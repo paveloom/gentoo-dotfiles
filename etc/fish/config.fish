@@ -21,3 +21,15 @@ bind ctrl-h backward-kill-word
 # Make `Ctrl+Left` and `Ctrl+Right` move between words
 bind ctrl-left prevd-or-backward-word
 bind ctrl-right nextd-or-forward-word
+
+# List the dependencies of a package that I maintain
+function my_qdepends
+    if test -n "$argv[1]"
+        qdepends -R $argv[1] \
+            | tr ' ' '\n' \
+            | tail -n +2 \
+            | xargs equery -N meta -H \
+            | awk -v RS='(^|\n) [*] ' '/paveloom/' \
+            | less
+    end
+end
