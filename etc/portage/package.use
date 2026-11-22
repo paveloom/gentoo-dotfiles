@@ -132,7 +132,7 @@ sys-devel/gcc jit
 media-libs/libbluray bdplus java
 media-video/vlc bluray vaapi
 
-app-text/tessdata_best L10N: en
+app-text/tessdata_best L10N: en ru
 
 media-libs/gd fontconfig
 
