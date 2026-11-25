@@ -50,8 +50,21 @@ map({ "n", "x" }, "s", "\"_s")
 -- Don't copy the replaced text when pasting in the Visual mode
 map("x", "p", "P")
 
--- Open a vertical split instead of a horizontal one with `<C-w><C-]>`
-map("n", "<C-w><C-]>", "<cmd>vert wincmd ]<cr>")
+-- Reuse a single vertical split to the right for `<C-w>]` and `<C-w><C-]>`
+map("n", "<C-w><C-]>", function()
+  local tag = vim.fn.expand("<cword>")
+  local right_win = vim.fn.win_getid(vim.fn.winnr("l"))
+  local cur_win = vim.api.nvim_get_current_win()
+
+  if right_win == 0 or right_win == cur_win then
+    vim.cmd.vsplit()
+  else
+    vim.api.nvim_set_current_win(right_win)
+  end
+
+  vim.cmd.tag(tag)
+end)
+map("n", "<C-w>]", "<C-w><C-]>", { remap = true })
 
 -- Break the undo block after every space
 map("i", "<space>", "<C-g>u<space>")
