@@ -203,6 +203,8 @@ net-libs/mbedtls threads
 media-libs/gst-plugins-base theora
 media-plugins/gst-plugins-meta theora v4l
 
+app-office/libreoffice pdfimport
+
 # Steam
 app-arch/bzip2             abi_x86_32
 app-arch/xz-utils          abi_x86_32
