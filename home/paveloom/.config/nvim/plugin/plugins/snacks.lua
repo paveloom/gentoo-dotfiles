@@ -34,6 +34,14 @@ require("snacks").setup({
         }
       },
       git_diff = {
+        layout = {
+          config = function(layout)
+            layout.layout[2].width = 0.7
+          end,
+          layout = {
+            box = "horizontal"
+          }
+        },
         previewers = {
           diff = {
             style = "syntax"
