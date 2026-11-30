@@ -17,6 +17,9 @@ vim.opt.timeout = false
 -- Allow the cursor to move to the upper line while pressing Left
 vim.opt.whichwrap = "<,>,[,]"
 
+-- Don't treat underscores as keywords
+vim.opt.iskeyword:remove("_")
+
 -- Make some of the invisible characters visible
 vim.opt.list = true
 vim.opt.listchars = { tab = "  ", trail = "-", nbsp = "+" }
