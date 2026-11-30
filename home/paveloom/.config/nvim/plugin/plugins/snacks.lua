@@ -48,6 +48,9 @@ require("snacks").setup({
           }
         }
       },
+      lsp_references = {
+        include_current = true
+      },
       lsp_symbols = {
         sort = {
           fields = { "idx" }
