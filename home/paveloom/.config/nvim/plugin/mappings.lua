@@ -15,9 +15,8 @@ map("i", "<C-Up>", "<C-o>5gk")
 map({ "n", "v" }, "<C-Down>", "5gj")
 map({ "n", "v" }, "<C-Up>", "5gk")
 
--- Delete previous words with <C-Esc>
-map("c", "<C-H>", "<C-w><C-l>")
-map("i", "<C-H>", "<C-w>")
+-- Delete previous words with <C-BS>
+map({ "c", "i" }, "<C-BS>", "<C-w>")
 
 -- Insert from the system clipboard with <C-v>
 map("i", "<C-v>", "<C-r><C-p>+")
