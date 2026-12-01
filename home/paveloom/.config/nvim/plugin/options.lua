@@ -1,8 +1,9 @@
 -- Set the color scheme
 vim.cmd.colorscheme("custom")
 
--- Split to the right by default
+-- Split to the right and below by default
 vim.opt.splitright = true
+vim.opt.splitbelow = true
 
 -- Show line numbers
 vim.opt.number = true
