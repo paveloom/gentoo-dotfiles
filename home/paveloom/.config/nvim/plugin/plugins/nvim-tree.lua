@@ -38,6 +38,12 @@ require("nvim-tree").setup({
 
     map("n", "<Esc>", api.tree.close, opts("Close"))
   end,
+  update_focused_file = {
+    enable = true,
+    update_root = {
+      enable = true
+    }
+  },
   diagnostics = {
     enable = true,
     show_on_dirs = true
