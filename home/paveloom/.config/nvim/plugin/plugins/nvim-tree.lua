@@ -34,7 +34,7 @@ require("nvim-tree").setup({
       }
     end
 
-    api.config.mappings.default_on_attach(buffer)
+    api.map.on_attach.default(buffer)
 
     map("n", "<Esc>", api.tree.close, opts("Close"))
   end,
