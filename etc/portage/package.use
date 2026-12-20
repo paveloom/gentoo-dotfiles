@@ -214,6 +214,9 @@ kde-apps/kio-extras mtp
 kde-apps/kio-extras ios
 kde-frameworks/solid ios
 
+# Enable support for more file metadata in KDE's Dolphin
+kde-frameworks/kfilemetadata epub ffmpeg mobi
+
 # Steam
 app-arch/bzip2             abi_x86_32
 app-arch/xz-utils          abi_x86_32
