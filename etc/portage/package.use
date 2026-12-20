@@ -207,6 +207,10 @@ app-office/libreoffice pdfimport
 
 kde-frameworks/kimageformats heif
 
+# Enable support for iOS devices in KDE
+kde-apps/kio-extras ios
+kde-frameworks/solid ios
+
 # Steam
 app-arch/bzip2             abi_x86_32
 app-arch/xz-utils          abi_x86_32
