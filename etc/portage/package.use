@@ -207,6 +207,9 @@ app-office/libreoffice pdfimport
 
 kde-frameworks/kimageformats heif
 
+# Enable support for Android devices in KDE
+kde-apps/kio-extras mtp
+
 # Enable support for iOS devices in KDE
 kde-apps/kio-extras ios
 kde-frameworks/solid ios
