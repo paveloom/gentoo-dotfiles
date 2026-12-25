@@ -21,7 +21,7 @@ pre_src_compile() {
     _steve_limit
 }
 
-post_src_compile() {
+post_src_install() {
     _steve_reset
 }
 
