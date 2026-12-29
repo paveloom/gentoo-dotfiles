@@ -17,10 +17,10 @@ if test $gnupg_SSH_AUTH_SOCK_by -ne %self
 end
 
 # Add local binaries to the `PATH`
-fish_add_path $HOME/.local/bin
+fish_add_path -g $HOME/.local/bin
 
 # Add compiled Go packages to the `PATH`
-fish_add_path $HOME/go/bin
+fish_add_path -g $HOME/go/bin
 
 # Prefer the Rust toolchain from `rustup`
-fish_add_path $HOME/.cargo/bin
+fish_add_path -g $HOME/.cargo/bin

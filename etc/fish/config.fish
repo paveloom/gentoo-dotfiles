@@ -4,7 +4,7 @@
 # by files with the same name in $XDG_CONFIG_HOME/fish/conf.d
 
 # Disable the greeting
-set -U fish_greeting
+set -g fish_greeting
 
 # Set the default editor
 set -x EDITOR /bin/nvim
