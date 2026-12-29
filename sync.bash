@@ -26,7 +26,7 @@ rsync() {
     flags=()
 
     if "$no_chmod"; then
-        flags+=("--chmod=D755,F644")
+        flags+=("--chmod=D755,F644,Fa+X")
     fi
 
     if "$no_chown"; then
