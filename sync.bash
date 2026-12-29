@@ -49,6 +49,7 @@ main() {
         "etc/eixrc" \
         "etc/env.d/99custom" \
         "etc/fish/" \
+        "etc/fstab" \
         "etc/locale.conf" \
         "etc/locale.gen" \
         "etc/nftables/" \
