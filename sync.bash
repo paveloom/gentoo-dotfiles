@@ -4,9 +4,6 @@ PREFIX="/"
 ROOT="$(realpath -e "$0" | xargs dirname)"
 
 rsync() {
-    local timestamp
-    timestamp=$(date +'%Y-%m-%d-%H-%M-%S')
-
     local backup_dir="${ROOT}/backups/${timestamp}"
 
     local no_chmod=true
@@ -43,6 +40,9 @@ rsync() {
 
 main() {
     sudo -v || exit
+
+    declare -g timestamp
+    timestamp=$(date +'%Y-%m-%d-%H-%M-%S')
 
     rsync \
         "etc/bash/" \
