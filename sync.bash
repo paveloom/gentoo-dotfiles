@@ -113,6 +113,9 @@ main() {
 
     rsync --chown=plasmalogin:plasmalogin \
         "var/lib/plasmalogin/.config/plasma-localerc"
+
+    rsync --chown=root:portage \
+        "var/lib/portage/world"
 }
 
 main
