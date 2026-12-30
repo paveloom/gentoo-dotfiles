@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+set -e
+
 PREFIX="/"
 ROOT="$(realpath -e "$0" | xargs dirname)"
 
