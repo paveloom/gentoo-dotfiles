@@ -4,8 +4,8 @@ PARTUUID=d47446ab-cf84-4373-b714-684ac0fac28c         /efi                  vfat
 PARTUUID=ae869278-7639-442b-872f-cb72fc8fa184         /                     ext4      defaults,noatime,data=writeback    0         1
 
 # Gentoo test environment
-/home/paveloom/Repositories/paveloom/gentoo/gentoo    /mnt/gentoo/gentoo    auto      bind,X-mount.mkdir
-/home/paveloom/Repositories/paveloom/gentoo/guru      /mnt/gentoo/guru      auto      bind,X-mount.mkdir
+/home/paveloom/Repositories/paveloom/gentoo/gentoo    /mnt/gentoo/gentoo    auto      bind,ro,X-mount.mkdir              0         0
+/home/paveloom/Repositories/paveloom/gentoo/guru      /mnt/gentoo/guru      auto      bind,ro,X-mount.mkdir              0         0
 
 # Nginx
-/home/paveloom/Repositories/paveloom/site             /mnt/nginx/site       auto      bind,X-mount.mkdir
+/home/paveloom/Repositories/paveloom/site             /mnt/nginx/site       auto      bind,ro,X-mount.mkdir              0         0
