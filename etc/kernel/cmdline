@@ -1,0 +1,1 @@
+ root=UUID=4415b04f-639a-4e21-8ea5-774c34ae18b4 rootfstype=ext4 rootflags=defaults,noatime,data=writeback amdgpu.dcdebugmask=0x10

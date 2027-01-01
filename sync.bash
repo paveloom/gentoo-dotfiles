@@ -52,6 +52,7 @@ main() {
         "etc/env.d/99custom" \
         "etc/fish/" \
         "etc/fstab" \
+        "etc/kernel/cmdline" \
         "etc/locale.conf" \
         "etc/locale.gen" \
         "etc/nftables/" \
