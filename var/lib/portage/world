@@ -164,6 +164,7 @@ media-gfx/img2pdf
 media-gfx/inkscape
 media-gfx/krita
 media-gfx/potrace
+media-gfx/skanpage
 media-libs/chromaprint
 media-plugins/gst-plugins-libde265
 media-sound/fooyin
